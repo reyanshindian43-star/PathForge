@@ -1,41 +1,125 @@
-# PathForge
+# 🧭 PathForge — Find Your Path
 
-A React + Vite career roadmap explorer. It includes searchable career paths, staged learning checklists, resource links, GitHub repository links and locally saved progress.
+**PathForge** is a career roadmap explorer designed to help people discover different career paths, understand the skills they need to develop, and explore useful learning resources along the way.
 
-## Requirements
-- Node.js 20.19+ or 22.12+
-- npm
+Whether you're interested in web development, programming, or another technology field, PathForge helps organize your learning journey into structured roadmaps.
 
-## Run locally
+## ✨ Features
+
+- **Career Roadmaps** — Explore structured roadmaps for different career paths.
+- **Step-by-Step Learning** — Follow learning stages and understand what to learn next.
+- **Skill Tracking** — Track your learning progress with interactive checklists.
+- **Learning Resources** — Find useful resources to help you develop your skills.
+- **GitHub Repositories** — Explore open-source projects related to your learning path.
+- **Search & Filtering** — Find roadmaps that match your interests.
+- **Progress Persistence** — Your progress is saved locally using `localStorage`.
+- **Responsive Design** — Use PathForge across different screen sizes.
+
+## 🛠️ Built With
+
+- React
+- Vite
+- React Router DOM
+- JavaScript
+- CSS
+- Lucide React
+
+## 🚀 Getting Started
+
+Follow these steps to run PathForge locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+**2. Navigate into the project directory**
+
+```bash
+cd pathforge
+```
+
+**3. Install dependencies**
+
 ```bash
 npm install
+```
+
+**4. Start the development server**
+
+```bash
 npm run dev
 ```
-Open the local URL printed by Vite.
 
-## Production build
-```bash
-npm run build
-npm run preview
+**5. Open the local URL**
+
+Vite will display a local development URL in your terminal, usually:
+
+```text
+http://localhost:5173
 ```
 
-## Project structure
-- `src/data/roadmaps.js` — roadmap content, languages, resources and repositories.
-- `src/pages/Home.jsx` — career directory, search and category filters.
-- `src/pages/RoadmapPage.jsx` — individual roadmap detail.
-- `src/pages/About.jsx` — project overview and creator information.
-- `src/components/Stage.jsx` — expandable learning stage and skill checklist.
-- `src/hooks/useProgress.js` — progress persistence with localStorage.
-- `src/styles.css` — responsive dark theme.
+## 📁 Project Structure
 
-## Add a career
-Add another object to `roadmaps` in `src/data/roadmaps.js`. Give it a unique `id`, title, category, description, languages, stages and repository entries. The UI reads the data automatically.
+```text
+pathforge/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── RoadmapCard.jsx
+│   │   └── Stage.jsx
+│   ├── data/
+│   │   └── roadmaps.js
+│   ├── hooks/
+│   ├── pages/
+│   │   ├── About.jsx
+│   │   ├── Home.jsx
+│   │   └── RoadmapPage.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles.css
+├── index.html
+├── package.json
+└── README.md
+```
 
-## Notes
-- Progress is stored in the current browser using localStorage. It is not synced across devices.
-- The included career paths are starter examples, not a guarantee of employment or a fixed timeline.
-- Repository links point to public projects. Review each project's README and license before using its code.
-- No API key is required. You can later add a backend or GitHub API integration if you need accounts, live repository metadata or shared progress.
+## 💾 Progress Storage
 
-## About
-PathForge was created by **B. Reyansh**. The About page explains the project's goal: helping learners explore career paths, follow skill-based roadmaps, find resources and track learning progress.
+PathForge uses browser `localStorage` to save learning progress.
+
+This means your progress can remain available when you revisit the website using the same browser, provided its local storage hasn't been cleared.
+
+## 🎯 Project Goal
+
+The goal of PathForge is to make exploring technology careers and planning a learning journey easier.
+
+Instead of feeling overwhelmed by everything there is to learn, users can follow organized roadmaps and make progress one step at a time.
+
+## 👨‍💻 Creator
+
+Created by **B. Reyansh**.
+
+PathForge is a personal project built to explore React development and create something useful for people planning their learning journeys.
+
+## 🔗 Connect
+
+- **GitHub:** [B. Reyansh](https://github.com/reyanshindian43-star)
+- **Discord:** [Join the community](https://discord.com/invite/KTZHmUWPQ4)
+
+---
+
+<p align="center">
+  Made with ❤️ by B. Reyansh
+</p>
